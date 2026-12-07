@@ -1,6 +1,6 @@
 # Job costing and margin check
 
-Practice project with made-up data, made with an AI assistant as a learning exercise. The owner of a home-services company asks which jobs actually make money once labor and materials are paid for. This workbook works out the cost and margin of every job and flags the ones below the target.
+Practice project with made-up data, built as a learning exercise. The owner of a home-services company asks which jobs actually make money once labor and materials are paid for. This workbook works out the cost and margin of every job and flags the ones below the target.
 
 ## What's in the workbook
 
